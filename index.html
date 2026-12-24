@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preload"
+      as="image"
+      href="images/Herobg.webp">
+
+    <title>Music Tutorship</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+
+    <meta name="description" content="Learn music production with L.J. Vijay through a structured mentorship program. Master production, mixing, arrangement, sound design, and confidently release your own music.">
+    <meta name="keywords" content="Music Production Course, Music Production Mentorship, L.J. Vijay, Music Producer, Mixing, Sound Design, Arrangement, Learn Music Production, Music Tutorship">
+    <meta name="robots" content="index,follow">
+    <meta name="author" content="L.J. Vijay">
+
+    <link rel="canonical" href="https://yourdomain.com/">
+
+    <link rel="icon" type="image/png" href="images/icon.png">
+    <link rel="apple-touch-icon" href="images/icon.png">
+
+    <meta property="og:title" content="Music Tutorship | Premium Music Production Mentorship">
+    <meta property="og:description" content="Master music production with industry mentor L.J. Vijay and confidently release your own music.">
+    <meta property="og:image" content="https://yourdomain.com/images/og-image.jpg">
+    <meta property="og:url" content="https://yourdomain.com">
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@mux/mux-player"
+      defer>
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context":"https://schema.org",
+        "@type":"Course",
+        "name":"Music Production Mentorship",
+        "description":"Premium music production mentorship by L.J. Vijay.",
+        "provider":{
+          "@type":"Person",
+          "name":"L.J. Vijay"
+        }
+      }
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];t=b.createElement(e);t.async=!0;
+      t.src=v;s=b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t,s)}(window, document,'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '994510856365306');
+      fbq('track', 'PageView');
+      </script>
+      <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=994510856365306&ev=PageView&noscript=1"/>
+    </noscript>
+<!-- End Meta Pixel Code -->
+ 
+</head>
+
+<body>
+    <header class="header">
+
+      <div class="header-grid container">
+
+        <!-- LOGO + MOBILE MENU BUTTON -->
+        <div class="header-left">
+
+          <a href="#" class="logo">
+            <img
+              class="logoimg"
+              src="./images/logo.svg"
+              alt="Music Tutorship"
+            >
+            <p class="small-title">Music Tutorship</p>
+          </a>
+
+          <!-- MOBILE MENU BUTTON -->
+          <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            MENU
+          </button>
+
+        </div>
+
+
+        <!-- DESKTOP NAV -->
+        <nav class="desktop-nav">
+          <a href="#about">About</a>
+          <a href="#works">Works</a>
+          <a href="#curriculum">Curriculum</a>
+          <a href="#testimonials">Testimonials</a>
+        </nav>
+
+
+        <!-- DESKTOP CTA -->
+        <div class="header-right">
+          <a href="#contact" class="header-btn">Enquire Now</a>
+        </div>
+
+
+        <!-- MOBILE MENU -->
+        <div class="mobile-menu" id="mobileMenu">
+
+          <nav class="mobile-nav">
+            <a href="#about">About</a>
+            <a href="#works">Works</a>
+            <a href="#curriculum">Curriculum</a>
+            <a href="#testimonials">Testimonials</a>
+          </nav>
+
+          <a href="#contact" class="header-btn mobile-header-btn">
+            Enquire Now
+          </a>
+
+        </div>
+
+      </div>
+
+    </header>
+    
+    <section class="hero2" id="contact">
+      
+      <video class="hero2-video" autoplay muted loop playsinline>
+        <source src="video/hero.mp4" type="video/mp4">
+      </video>
+
+      <div class="hero-overlay"></div>
+      
+        <div class="container">
+          <div class="hero2-content">
+
+            <!-- left -->
+
+            <div class="hero2-left reveal">
+              <h1>
+                COMPLETE MUSIC PRODUCTION MASTERY COURSE
+              </h1>
+
+              <p class="hero2-description">
+                Master the art of music production from beginner to advanced level with our comprehensive group learning program.
+              </p>
+
+              <p class="hero2-seat">
+                Only <span>13 Seats</span> Per Batch Will Be Available For The Upcoming Cohort
+              </p>
+            
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="hero2-form reveal">
+
+              <h2>Start Your Journey</h2>
+
+              <form id="applyForm">
+                <div class="form-row">
+
+                  <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Your Name*"
+                    required
+                  >
+
+                  <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Enter Your Number*"
+                    required
+                  >
+
+                </div>
+
+                <div class="form-row">
+
+                  <input
+                    type="url"
+                    id="music-link"
+                    placeholder="Music Link (Ex: YouTube)"
+                  >
+
+                  <select name="budget" id="budget" required>
+
+                    <option value="" disabled selected>
+                      Financial Commitment*
+                    </option>
+                    
+                    <option value="I Understand This Requires An Investment Of ₹1,59,000,
+                          And I Have The Capital Ready If Accepted.">
+                      I Understand This Requires An Investment Of ₹1,59,000 + GST,
+                      And I Have The Capital Ready If Accepted.
+                    </option>
+
+                    <option value="I Am Highly Interested But Would Need To Discuss
+                          EMI Payment Plan Options.">
+                      I Am Highly Interested But Would Need To Discuss
+                      EMI Payment Plan Options.
+                    </option>
+
+                    <option value="I Cannot Commit To This Financial Level At This Time.">
+                      I Cannot Commit To This Financial Level At This Time.
+                    </option>
+                  </select>
+
+                </div>
+
+                <textarea
+                  id="message"
+                  rows="3"
+                  placeholder="What Stops You From Finishing And Releasing Tracks?*"
+                  required
+                ></textarea>
+                
+                <!-- TERMS & PRIVACY CONSENT -->
+
+                <div class="form-consent">
+
+                  <input
+                    type="checkbox"
+                    id="termsConsent"
+                    name="termsConsent"
+                    required
+                  >
+
+                  <label for="termsConsent">
+                    By Continuing, I Agree To The
+                    <a
+                      href="https://www.musictutorship.in/terms-of-services"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Terms Of Services
+                    </a>
+                    And
+                    <a
+                      href="https://www.musictutorship.in/privacy-policy"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Privacy Policy
+                    </a>
+                  </label>
+
+                </div>
+
+                <button type="submit" id="submitBtn" class="submit-btn">
+                  <span class="button-text">Apply Now</span> 
+                </button>
+
+                <p class="batch-info">Next Batch Starts From <span class="blink">January</span></p>
+
+              </form>
+
+              <!-- SUCCESS MESSAGE -->
+                <div class="form-success" id="formSuccess">
+
+                  <div class="success-icon">
+                    <span></span>
+                  </div>
+
+                  <h2>You're In</h2>
+
+                  <p>We've received your application. Our team will reach out soon to discuss your next step.</p>
+
+                </div>
+
+            </div>
+
+          </div>
+        </div>
+    </section>
+
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat stagger">
+          <h2 class="rating-value">
+            4.9 <span class="rating-star">★</span>
+          </h2>
+
+          <p>Average Rating</p>
+        </div>
+
+        <div class="stat stagger">
+          <h2>300+</h2>
+
+          <p>Students Mentored</p>
+        </div>
+
+        <div class="stat stagger">
+          <h2>60M+</h2>
+
+          <p>Total Streams</p>
+        </div>
+
+        <div class="stat stagger">
+          <h2>98%</h2>
+
+          <p>Student Success Rate</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cinematic-video" id="cinematicVideo">
+      <div class="cinematic-video-wrapper">
+
+        <mux-player
+          id="backgroundVideo"
+          playback-id="nJTWDEoUkhffiDsgZ3CrpM00XtGMrQ25I1zHqMNysQgs"
+          playsinline
+          loop
+          controls
+          preload="auto">
+        </mux-player>
+
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <h2 class="reveal">
+          SEE WHAT OUR STUDENTS SAYS
+        </h2>
+
+        <div class="testimonial-grid">
+          <div class="testimonial stagger">
+            <p>
+              “ We had a most interesting learning experience in Music tutorship
+              under guidance of Vijay sir. He gave us a proper roadmap
+              customised for our goals and he’s been guiding us constantly with
+              motivation and self discipline. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Sarwina</h4>
+
+                <span>Personalised Mentorship</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial stagger">
+            <p>
+              “ I’ve already started producing my tracks with more confidence
+              and Mr. Vijay gave us excellent mentoring from how to structure
+              the composition to producing it. Loved every sessions and
+              detailings went to it. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Ela Maran</h4>
+
+                <span>Batch 2B</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial stagger">
+            <p>
+              “ I’ve took the three months program and it’s already second month
+              now and I’m loving every sessions and Vijay’s guidance is amazing
+              and I wish everyone who’s aspiring to be a music producer could
+              join and experience the class and way he explains the concepts. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Praveen</h4>
+
+                <span>Batch 3A</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial stagger">
+            <p>
+              “ We had a most interesting learning experience in Music tutorship
+              under guidance of Vijay sir. He gave us a proper roadmap
+              customised for our goals and he’s been guiding us constantly with
+              motivation and self discipline. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Sarwina</h4>
+
+                <span>Personalised Mentorship</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial stagger">
+            <p>
+              “ I’ve already started producing my tracks with more confidence
+              and Mr. Vijay gave us excellent mentoring from how to structure
+              the composition to producing it. Loved every sessions and
+              detailings went to it. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Ela Maran</h4>
+
+                <span>Batch 2B</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial stagger">
+            <p>
+              “ I’ve took the three months program and it’s already second month
+              now and I’m loving every sessions and Vijay’s guidance is amazing
+              and I wish everyone who’s aspiring to be a music producer could
+              join and experience the class and way he explains the concepts. “
+            </p>
+
+            <div class="person">
+              <div>
+                <h4>Praveen</h4>
+
+                <span>Batch 3A</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-video stagger">
+            <iframe
+                id="testimonialVideo"
+                src="https://www.youtube.com/embed/kyK_FtthUkY?enablejsapi=1"
+                title="Student Testimonial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="testimonial-video stagger">
+            <iframe
+                id="testimonialVideo"
+                src="https://www.youtube.com/embed/5QXrdnPD3x8?enablejsapi=1"
+                title="Student Testimonial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="testimonial-video stagger">
+            <iframe
+                id="testimonialVideo"
+                src="https://www.youtube.com/embed/2H5MWS6S1eE?enablejsapi=1"
+                title="Student Testimonial"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="roadmap" id="curriculum">
+      <div class="container">
+        <h2 class="section-title reveal">
+          YOUR ROADMAP TO BECOMING A <br />
+          RELEASED ARTIST
+        </h2>
+
+        <div class="roadmap-wrapper">
+          <!-- Module 1 -->
+
+          <div class="roadmap-card stagger">
+            <div class="month-box">
+              <span>MODULE</span>
+              <h3>01</h3>
+            </div>
+
+            <div class="roadmap-content">
+              <h3>Foundations Of Music Production</h3>
+
+              <ul>
+                <li>Introduction to Digital Audio Workstations (DAWs)</li>
+                <li>Understanding audio interfaces and MIDI</li>
+                <li>Basic music theory for producers</li>
+                <li>Setting up your home studio</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Module 2 -->
+
+          <div class="roadmap-card stagger">
+            <div class="month-box">
+              <span>MODULE</span>
+              <h3>02</h3>
+            </div>
+
+            <div class="roadmap-content">
+              <h3>Recording Techniques</h3>
+
+              <ul>
+                <li>Microphone placement and techniques</li>
+                <li>Recording vocals and instruments</li>
+                <li>Multi-track recording</li>
+                <li>Managing recording sessions</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Module 3 -->
+
+          <div class="roadmap-card stagger">
+            <div class="month-box">
+              <span>MODULE</span>
+              <h3>03</h3>
+            </div>
+
+            <div class="roadmap-content">
+              <h3>Mixing And Sound Design</h3>
+
+              <ul>
+                <li>EQ, compression, and effects</li>
+                <li>Creating depth with reverb and delay</li>
+                <li>Sound design and synthesis</li>
+                <li>Automation and dynamic processing</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Module 4 -->
+
+          <div class="roadmap-card stagger">
+            <div class="month-box">
+              <span>MODULE</span>
+              <h3>04</h3>
+            </div>
+
+            <div class="roadmap-content">
+              <h3>Advanced Production Techniques</h3>
+
+              <ul>
+                <li>Genre-specific production styles</li>
+                <li>Collaboration with other musicians</li>
+                <li>Creative sampling and remixing</li>
+                <li>Building your unique sound</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Module 5 -->
+
+          <div class="roadmap-card stagger">
+            <div class="month-box">
+              <span>MODULE</span>
+              <h3>05</h3>
+            </div>
+
+            <div class="roadmap-content">
+              <h3>Mastering And Distribution</h3>
+
+              <ul>
+                <li>Audio mastering fundamentals</li>
+                <li>Preparing tracks for distribution</li>
+                <li>Digital platforms and streaming</li>
+                <li>Building your music career</li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="outcomes">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>WHAT YOU'LL ACHIEVE BY THE END OF THE PROGRAM</h2>
+            </div>
+
+            <div class="outcomes-grid">
+                <article class="outcome-card stagger">
+                    <span class="number">01</span>
+                    <h3>Create</h3>
+                    <p>
+                    Turn ideas into complete productions using professional workflows,
+                    sound design, and arrangement techniques.
+                    </p>
+                </article>
+
+                <article class="outcome-card stagger">
+                    <span class="number">02</span>
+                    <h3>Refine</h3>
+                    <p>
+                    Receive expert feedback, polish your track, and prepare it for
+                    commercial release through mixing and final production.
+                    </p>
+                </article>
+
+                <article class="outcome-card stagger">
+                    <span class="number">03</span>
+                    <h3>Release</h3>
+                    <p>
+                    Launch your music with professional artwork, promotional assets,
+                    and official distribution through a record label.
+                    </p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="mentor" id="about">
+        <div class="container">
+            <div class="mentor-content">
+                <div class="mentor-text reveal">
+                    <h2>MEET YOUR MENTOR, <span class=name>Vijay</span></h2>
+                    
+                    <div class="mentor-copy">
+                      <p class="mentor-description">
+                        With over a decade of experience in music production, I've dedicated my career to helping aspiring musicians unlock their creative potential. My journey spans working with renowned artists, producing tracks that have reached millions, and mentoring hundreds of students who've built successful music careers.
+                      </p>
+
+                      <div class="mentor-stats">
+
+                        <div class="mentor-stat">
+                          <h3>10+</h3>
+                          <p>years experience</p>
+                        </div>
+
+                        <div class="mentor-stat">
+                          <h3>300+</h3>
+                          <p>students taught</p>
+                        </div>
+
+                        <div class="mentor-stat">
+                          <h3>60M+</h3>
+                          <p>streams</p>
+                        </div>
+
+                      </div>
+
+                      <blockquote class="mentor-quote">
+                        “ Music Production Is Ultimately About Storytelling, Emotion, And
+                        Connecting With Listeners, Not Just Technical Execution. ”
+                      </blockquote>
+
+                    </div>
+                    
+                </div>
+
+                <div class="mentor-image reveal">
+                    <img src="images/MENTOR.svg" alt="L.J. Vijay" loading="lazy" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="industry" id="works">
+        <div class="container">
+
+            <div class="industry-header reveal">
+                <h2>
+                    FEATURED WORKS
+                </h2>
+            </div>
+
+            <div class="spotify-wrapper reveal">
+              <div id="spotifyEmbed"></div>
+            </div>
+
+            <p class="industry-caption">
+            A Curated Selection Of Productions, Arrangements, And Collaborations
+            Spanning L.J. Vijay's Career.
+            </p>
+
+            <div class="industry-stats">
+
+                <div class="stat-column stagger">
+                    <h4>Genres</h4>
+                    <ul>
+                    <li>Film</li>
+                    <li>Pop</li>
+                    <li>Electronic</li>
+                    <li>World</li>
+                    </ul>
+                </div>
+
+                <div class="stat-column stagger">
+                    <h4>Collaborators</h4>
+                    <ul>
+                    <li>Ghibran</li>
+                    <li>Vijay Antony</li>
+                    <li>D Imman</li>
+                    <li>C Sathya</li>
+                    <li>Vishal C</li>
+                    </ul>
+                </div>
+
+                <div class="stat-column stagger">
+                    <h4>Specialisation</h4>
+                    <ul>
+                    <li>Production</li>
+                    <li>Mixing</li>
+                    <li>Sound Design</li>
+                    </ul>
+                </div>
+
+                <div class="stat-column stagger">
+                    <h4>Philosophy</h4>
+                    <ul>
+                    <li>Structured</li>
+                    <li>Creative</li>
+                    <li>Commercially Oriented</li>
+                    </ul>
+                </div>
+
+                <div class="stat-column stagger">
+                    <h4>Experience</h4>
+                    <ul>
+                    <li>10+ Years</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="faq-section" id="faq">
+
+      <div class="container">
+
+        <div class="faq-header">
+          <h2>FREQUENTLY ASKED QUESTIONS</h2>
+        </div>
+
+
+        <div class="faq-list">
+
+          <!-- FAQ 1 -->
+          <div class="faq-item active">
+
+            <button class="faq-question" type="button">
+
+              <span>
+                Who is the Producer Transformation Path for? 
+              </span>
+
+              <img
+                class="faq-icon"
+                src="images/close.svg"
+                alt="Close FAQ"
+              >
+
+            </button>
+
+            <div class="faq-answer">
+
+              <p>
+                Aspiring producers, independent artists, and working professionals who want clear, supportive guidance to help them create and finish their music. Advanced skills aren’t required. We’ll assess your level and goals during the application process. 
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+
+            <button class="faq-question" type="button">
+
+              <span>
+                How does the programme work? 
+              </span>
+
+              <img
+                class="faq-icon"
+                src="images/open.svg"
+                alt="Open FAQ"
+              >
+
+            </button>
+
+            <div class="faq-answer">
+
+              <p>
+                The journey lasts four months. For the first three months, you’ll take part in live online sessions, learning and creating alongside others. In the fourth month, you’ll experience the magic of working in a real studio with live musicians, culminating in a collaborative song release. Most sessions are in Tamil, led by the experienced L.J. Vijay. 
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+
+            <button class="faq-question" type="button">
+
+              <span>
+                What is the fee, and are payment options available?
+              </span>
+
+              <img
+                class="faq-icon"
+                src="images/open.svg"
+                alt="Open FAQ"
+              >
+
+            </button>
+
+            <div class="faq-answer">
+
+              <p>
+                The programme fee is ₹1,59,000. Check the pricing section for GST details, and contact our team to confirm installment or EMI options and the total amount before you sign up. 
+              </p>
+
+            </div>
+
+          </div>
+
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+
+            <button class="faq-question" type="button">
+
+              <span>
+                 What is the refund policy?
+              </span>
+
+              <img
+                class="faq-icon"
+                src="images/open.svg"
+                alt="Open FAQ"
+              >
+
+            </button>
+
+            <div class="faq-answer">
+
+              <p>
+                Please note that programme fees are non-refundable if you withdraw, miss sessions, or need to change plans, unless required by law. The ₹10,000 clarity session fee is also non-refundable, but it will be adjusted against your programme fee if you decide to enroll. Make sure to review the full Terms & Conditions, and only commit when you’re confident in your availability and financial readiness. 
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-content">
+
+        <p class="footer-copy">
+          © 2026 MUSIC TUTORSHIP. All Rights Reserved.
+        </p>
+
+        <div class="footer-links">
+          <a
+            href="https://www.musictutorship.in/privacy-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            PRIVACY POLICY
+          </a>
+
+          <a
+            href="https://www.musictutorship.in/terms-of-services"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            TERMS OF SERVICES
+          </a>
+        </div>
+
+      </div>
+    </footer>
+
+    <script src="https://open.spotify.com/embed/iframe-api/v1" async></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
